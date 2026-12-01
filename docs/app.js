@@ -1,4 +1,5 @@
 import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js";
+import { GLTFLoader } from "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/GLTFLoader.js";
 
 const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const canvas = document.getElementById("sky");
@@ -67,11 +68,55 @@ function resize() {
   camera.aspect = width / height;
   camera.updateProjectionMatrix();
   renderer.setSize(width, height, false);
+  const stageWidth = stageCanvas.clientWidth || width;
+  const stageHeight = stageCanvas.clientHeight || 420;
+  stageCamera.aspect = stageWidth / stageHeight;
+  stageCamera.updateProjectionMatrix();
+  stageRenderer.setSize(stageWidth, stageHeight, false);
 }
-resize();
 window.addEventListener("resize", resize);
 
 const clock = new THREE.Clock();
+const stageCanvas = document.getElementById("stage");
+const stageRenderer = new THREE.WebGLRenderer({ canvas: stageCanvas, antialias: true, alpha: true });
+stageRenderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.75));
+stageRenderer.outputColorSpace = THREE.SRGBColorSpace;
+const stageScene = new THREE.Scene();
+const stageCamera = new THREE.PerspectiveCamera(40, 1, 0.1, 40);
+stageCamera.position.set(0, 1.1, 6.2);
+stageScene.add(new THREE.HemisphereLight(0xfff4e0, 0x6b4a32, 1.3));
+const stageKey = new THREE.DirectionalLight(0xffd27a, 2.2);
+stageKey.position.set(3, 5, 4);
+stageScene.add(stageKey);
+const loaded = [];
+const gltfLoader = new GLTFLoader();
+
+function fitModel(root, targetSize, position) {
+  const box = new THREE.Box3().setFromObject(root);
+  const size = box.getSize(new THREE.Vector3());
+  const maxDim = Math.max(size.x, size.y, size.z) || 1;
+  root.scale.multiplyScalar(targetSize / maxDim);
+  const fitted = new THREE.Box3().setFromObject(root);
+  const center = fitted.getCenter(new THREE.Vector3());
+  root.position.x += position.x - center.x;
+  root.position.z += position.z - center.z;
+  root.position.y += position.y - fitted.min.y;
+  stageScene.add(root);
+  loaded.push(root);
+}
+
+function modelUrl(path) {
+  return new URL(path, window.location.href).href;
+}
+
+gltfLoader.load(modelUrl("models/desktop_pc/scene.gltf"), (gltf) => {
+  fitModel(gltf.scene, 2.5, new THREE.Vector3(1.7, -0.9, 0));
+});
+gltfLoader.load(modelUrl("models/planet/scene.gltf"), (gltf) => {
+  fitModel(gltf.scene, 1.7, new THREE.Vector3(-2.1, 0.15, -0.4));
+});
+resize();
+
 function frame() {
   requestAnimationFrame(frame);
   const t = clock.getElapsedTime();
@@ -84,8 +129,36 @@ function frame() {
   }
   camera.lookAt(0, 1.1, 0);
   renderer.render(scene, camera);
+  if (!reduced) {
+    loaded.forEach((model, index) => {
+      model.rotation.y += index === 0 ? 0.004 : 0.003;
+    });
+  }
+  stageCamera.lookAt(0, 0.2, 0);
+  stageRenderer.render(stageScene, stageCamera);
 }
 frame();
+
+const starfield = document.getElementById("starfield");
+for (let i = 0; i < 80; i += 1) {
+  const star = document.createElement("span");
+  star.className = "star";
+  star.style.left = `${Math.random() * 100}%`;
+  star.style.top = `${Math.random() * 100}%`;
+  const size = Math.random() * 2 + 1;
+  star.style.width = `${size}px`;
+  star.style.height = `${size}px`;
+  star.style.opacity = String(Math.random() * 0.5 + 0.3);
+  starfield.append(star);
+}
+for (let i = 0; i < 4; i += 1) {
+  const shot = document.createElement("span");
+  shot.className = "shoot";
+  shot.style.left = `${20 + Math.random() * 70}%`;
+  shot.style.top = `${Math.random() * 30}%`;
+  shot.style.animationDelay = `${Math.random() * 5}s`;
+  starfield.append(shot);
+}
 
 const roles = ["Full Stack Developer", "IT Project Manager", "Applied AI", "Work smart. Ship calm."];
 const roleNode = document.getElementById("role");
@@ -231,7 +304,7 @@ function takeQuiz(raw) {
   return `${note}\n\n${askQuiz()}`;
 }
 function helpText() {
-  return ["help", "whoami", "skills", "work", "omikuji", "janken rock | paper | scissors", "guess", "quiz", "tea", "clear"].join("\n");
+  return ["help", "whoami", "skills", "projects", "contact", "social", "omikuji", "janken rock | paper | scissors", "guess", "quiz", "tea", "clear"].join("\n");
 }
 function answer(line) {
   const lower = line.trim().toLowerCase();
@@ -243,7 +316,10 @@ function answer(line) {
     case "help": return helpText();
     case "whoami": return "Qyra\nFull stack developer and IT project manager.\nWork smart: a real system, used by real people.";
     case "skills": return "C#, .NET, Node, PHP, Vue, React, Next, TypeScript, Flutter, Python, SQL, Docker.";
-    case "work": return projects.map(([title]) => title).join("\n");
+    case "work":
+    case "projects": return projects.map(([title]) => title).join("\n");
+    case "contact": return "Email: bintangeko2120@gmail.com";
+    case "social": return "GitHub: https://github.com/Milize21";
     case "omikuji": { const slip = pick(fortunes); return `${slip[0]}\n${slip[1]}`; }
     case "janken": return playHand(rest.join(" "));
     case "guess": return startGuess();
