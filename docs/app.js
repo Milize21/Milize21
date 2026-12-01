@@ -10,7 +10,8 @@ scene.fog = new THREE.Fog(0xf6d7ae, 8, 28);
 const camera = new THREE.PerspectiveCamera(55, 1, 0.1, 80);
 camera.position.set(0, 1.4, 8);
 
-scene.add(new THREE.HemisphereLight(0xfff1d2, 0x8c6239, 1.15));
+const skyLight = new THREE.HemisphereLight(0xfff1d2, 0x8c6239, 1.15);
+scene.add(skyLight);
 const sunLight = new THREE.DirectionalLight(0xffc56a, 1.4);
 sunLight.position.set(-4, 4, 2);
 scene.add(sunLight);
@@ -28,6 +29,7 @@ const glow = new THREE.Mesh(
 glow.position.copy(sun.position);
 scene.add(glow);
 
+const hills = [];
 function hill(x, z, radius, color) {
   const mesh = new THREE.Mesh(
     new THREE.SphereGeometry(radius, 28, 18),
@@ -35,11 +37,19 @@ function hill(x, z, radius, color) {
   );
   mesh.position.set(x, -radius * 0.72, z);
   mesh.scale.y = 0.45;
+  mesh.userData.base = color;
   scene.add(mesh);
+  hills.push(mesh);
 }
 hill(-6, -4, 4.2, 0x6b4a32);
 hill(5.5, -5, 5, 0x8c6239);
 hill(0.4, -7, 6.5, 0x5c4030);
+const moon = new THREE.Mesh(
+  new THREE.SphereGeometry(0.48, 24, 24),
+  new THREE.MeshBasicMaterial({ color: 0xf7f3ea })
+);
+moon.position.set(2.2, 3.3, -6);
+scene.add(moon);
 
 const dustCount = 700;
 const dustGeo = new THREE.BufferGeometry();
@@ -117,12 +127,93 @@ gltfLoader.load(modelUrl("models/planet/scene.gltf"), (gltf) => {
 });
 requestAnimationFrame(resize);
 
+const DAY_CYCLE = 60;
+const skyStops = [
+  { t: 0.0, top: 0x1c2a4a, mid: 0xc46b4a, bottom: 0xf0b07a, fog: 0xc46b4a, sun: 0xffb060, light: 0.45, stars: 0.55 },
+  { t: 0.12, top: 0xf6c98a, mid: 0xffe3b0, bottom: 0xfff6e4, fog: 0xf6c98a, sun: 0xffd27a, light: 1.15, stars: 0.08 },
+  { t: 0.30, top: 0xf3f7fb, mid: 0xfff6d4, bottom: 0xfffaf0, fog: 0xfff3c4, sun: 0xfff4c2, light: 1.75, stars: 0 },
+  { t: 0.50, top: 0xf0a15a, mid: 0xffd7a0, bottom: 0xfff0d2, fog: 0xf0a15a, sun: 0xffb14a, light: 1.25, stars: 0.04 },
+  { t: 0.68, top: 0xc45a3a, mid: 0x6a3048, bottom: 0x2a1a32, fog: 0x6a3038, sun: 0xff7a3a, light: 0.5, stars: 0.55 },
+  { t: 0.84, top: 0x070b18, mid: 0x12182e, bottom: 0x070b16, fog: 0x070b18, sun: 0xdfe7ff, light: 0.12, stars: 1 },
+  { t: 1.0, top: 0x1c2a4a, mid: 0xc46b4a, bottom: 0xf0b07a, fog: 0xc46b4a, sun: 0xffb060, light: 0.45, stars: 0.55 }
+];
+
+function mixHex(a, b, t) {
+  const ar = (a >> 16) & 255;
+  const ag = (a >> 8) & 255;
+  const ab = a & 255;
+  const br = (b >> 16) & 255;
+  const bg = (b >> 8) & 255;
+  const bb = b & 255;
+  const r = Math.round(ar + (br - ar) * t);
+  const g = Math.round(ag + (bg - ag) * t);
+  const bl = Math.round(ab + (bb - ab) * t);
+  return (r << 16) | (g << 8) | bl;
+}
+
+function skyAt(phase) {
+  let i = 0;
+  while (i < skyStops.length - 2 && skyStops[i + 1].t < phase) i += 1;
+  const a = skyStops[i];
+  const b = skyStops[i + 1];
+  const span = b.t - a.t || 1;
+  const u = Math.min(1, Math.max(0, (phase - a.t) / span));
+  const mix = (key) => mixHex(a[key], b[key], u);
+  return {
+    top: mix("top"),
+    mid: mix("mid"),
+    bottom: mix("bottom"),
+    fog: mix("fog"),
+    sun: mix("sun"),
+    light: a.light + (b.light - a.light) * u,
+    stars: a.stars + (b.stars - a.stars) * u
+  };
+}
+
+function cssHex(value) {
+  return `#${value.toString(16).padStart(6, "0")}`;
+}
+
 function frame() {
   requestAnimationFrame(frame);
   const t = clock.getElapsedTime();
+  const phase = (t % DAY_CYCLE) / DAY_CYCLE;
+  const sky = skyAt(phase);
+  const day = Math.min(1, phase / 0.72);
+  const theta = Math.PI * (1 - day);
+  const lift = Math.sin(theta);
+  sun.position.set(Math.cos(theta) * 6.4, lift * 4.5 - 0.15, -6);
+  glow.position.copy(sun.position);
+  sun.material.color.setHex(sky.sun);
+  glow.material.color.setHex(sky.sun);
+  const above = lift > 0.12;
+  sun.visible = above;
+  glow.visible = above;
+  glow.material.opacity = above ? 0.22 + lift * 0.2 : 0;
+  moon.visible = !above;
+  moon.position.set(2.6, 3.2, -6);
+  sunLight.position.copy(sun.position);
+  sunLight.intensity = sky.light;
+  sunLight.color.setHex(sky.sun);
+  skyLight.intensity = 0.25 + sky.light * 0.45;
+  skyLight.color.setHex(sky.top);
+  scene.fog.color.setHex(sky.fog);
+  renderer.setClearColor(sky.top, 1);
+  dust.material.color.setHex(above ? 0xfff6df : 0xdfe7ff);
+  dust.material.opacity = above ? 0.55 : 0.2;
+  hills.forEach((mesh) => {
+    mesh.material.color.setHex(mixHex(mesh.userData.base, 0x100e14, sky.stars));
+  });
+  const rootStyle = document.documentElement.style;
+  rootStyle.setProperty("--sky-top", cssHex(sky.top));
+  rootStyle.setProperty("--sky-mid", cssHex(sky.mid));
+  rootStyle.setProperty("--sky-bottom", cssHex(sky.bottom));
+  const night = sky.stars > 0.6;
+  rootStyle.setProperty("--ink", night ? "#f6efe4" : "#3d2b1f");
+  rootStyle.setProperty("--brown", night ? "#f3d7a1" : "#6b4a32");
+  const stars = document.getElementById("starfield");
+  if (stars) stars.style.opacity = String(sky.stars);
   if (!reduced) {
-    sun.position.y = 2.25 + Math.sin(t * 0.25) * 0.15;
-    glow.position.copy(sun.position);
     dust.rotation.y = t * 0.02;
     camera.position.x += (pointer.x * 1.4 - camera.position.x) * 0.04;
     camera.position.y += (1.4 + pointer.y * -0.4 - camera.position.y) * 0.04;
