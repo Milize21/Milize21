@@ -107,7 +107,8 @@ h1 { font-size: clamp(3.2rem, 8vw, 6.4rem); line-height: 0.92; margin: 8px 0; }
 .bento, .grid, .timeline { display: grid; gap: 14px; }
 .bento { grid-template-columns: 1.4fr 1fr 1fr; margin: 10px 0 40px; }
 .card, .term, .project, .step {
-  background: var(--paper);
+  background: rgba(255, 250, 243, 0.96);
+  color: var(--ink);
   border: 1px solid var(--line);
   border-radius: 22px;
   box-shadow: var(--shadow);
