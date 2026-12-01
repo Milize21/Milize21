@@ -3,7 +3,6 @@
 <img src="assets/banner.jpg" alt="A bright yellow neon torii over water, with blossom branches and a night city" width="100%"/>
 
 # Hello, I'm Qyra
-### Bintang Eko Ramadhan
 
 [![Typing](https://readme-typing-svg.demolab.com?font=Zen+Maru+Gothic&weight=700&size=22&duration=2800&pause=900&color=FFCC00&center=true&vCenter=true&width=780&height=50&lines=Qyra+%C2%B7+Full+Stack+Developer;IT+Project+Manager+%C2%B7+Applied+AI;From+a+business+need+to+a+system+that+runs)](https://github.com/Milize21)
 
@@ -35,7 +34,7 @@ The commands below only open.
 ```text
 qyra@workshop:~$ whoami
 Qyra
-Bintang Eko Ramadhan · Full Stack Developer & IT Project Manager
+Full Stack Developer & IT Project Manager
 ```
 
 </details>
