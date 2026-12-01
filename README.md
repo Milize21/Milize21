@@ -4,194 +4,277 @@
 
 # Hello, I'm Qyra
 
-[![Typing](https://readme-typing-svg.demolab.com?font=Libre+Baskerville&weight=700&size=22&duration=2800&pause=900&color=6B4A32&center=true&vCenter=true&width=780&height=50&lines=Qyra+%C2%B7+Full+Stack+Developer;IT+Project+Manager+%C2%B7+Applied+AI;Work+smart.+Ship+calm.)](https://github.com/Milize21)
+[![Typing](https://readme-typing-svg.demolab.com?font=Libre+Baskerville&weight=700&size=24&duration=2800&pause=900&color=E8B86D&center=true&vCenter=true&width=820&height=54&lines=Full+Stack+Developer+%C2%B7+IT+Project+Manager;Applied+AI%2C+kept+inside+the+building;Work+smart.+Ship+calm.)](https://github.com/Milize21)
 
 <p>
-  <a href="https://milize21.github.io/Milize21/"><img alt="Open the senja portfolio" src="https://img.shields.io/badge/Senja_portfolio-open_the_3D_page-E8B86D?style=for-the-badge&labelColor=6B4A32&color=E8B86D"/></a>
-  <a href="https://github.com/Milize21"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Qyra-6B4A32?style=for-the-badge&logo=github&logoColor=FBF6EE"/></a>
-  <a href="mailto:bintangeko2120@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-say_hello-E8B86D?style=for-the-badge&logo=gmail&logoColor=4A3424"/></a>
-  <img alt="Location" src="https://img.shields.io/badge/Based_in-South_Tangerang-F3D7A1?style=for-the-badge&logo=googlemaps&logoColor=4A3424"/>
+  <a href="https://milize21.github.io/Milize21/"><img alt="Open the senja portfolio" src="https://img.shields.io/badge/Senja_portfolio-open_the_3D_page-E8B86D?style=for-the-badge&labelColor=3D2B1F&color=E8B86D"/></a>
+  <a href="https://github.com/Milize21"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Qyra-3D2B1F?style=for-the-badge&logo=github&logoColor=F6D7A2"/></a>
+  <a href="mailto:bintangeko2120@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-say_hello-F6D7A2?style=for-the-badge&logo=gmail&logoColor=3D2B1F"/></a>
+  <img alt="Location" src="https://img.shields.io/badge/South_Tangerang-senja-E8B86D?style=for-the-badge&logo=googlemaps&logoColor=3D2B1F"/>
 </p>
 
-<sub>White sky. Soft brown. Warm yellow. Listen, build, and leave the system running.</sub>
+<sub>White sky. Soft brown. Warm yellow. A requirement becomes a system, and the system stays in use.</sub>
 
 </div>
 
-## Terminal
-
-<div align="center">
-
-<a href="https://milize21.github.io/Milize21/#terminal"><img alt="Open the senja terminal" src="https://img.shields.io/badge/%E2%96%B6_open_terminal-inside_the_portfolio-E8B86D?style=for-the-badge&labelColor=6B4A32&color=E8B86D"/></a>
-
-The portfolio page has a 3D senja scene, a typing line, a project grid, a timeline, and a terminal you can type in.  
-The commands below only open.
-
-</div>
-
-<details>
-<summary><code>whoami</code></summary>
-
-```text
-qyra@workshop:~$ whoami
-Qyra
-Full Stack Developer & IT Project Manager
-```
-
-</details>
-
-<details>
-<summary><code>omikuji</code></summary>
-
-```text
-Luck
-A good day to finish one ticket.
-The slip that changes every time lives in the terminal.
-```
-
-</details>
-
-<details>
-<summary><code>janken rock</code></summary>
-
-```text
-You: rock
-Qyra: paper
-Paper covers rock. The live match is in the terminal, and the result is not fixed.
-```
-
-</details>
-
-<details>
-<summary><code>sudo</code></summary>
-
-```text
-Qyra declines, politely.
-Root is not available on this profile.
-```
-
-</details>
-
----
-
-## About
-
-Full stack developer and IT project manager. I turn a business process into a system people actually use: from the requirement and the workflow, through build, test, and rollout.
-
-The path ran from junior developer to leading IT across a mining group with several subsidiaries, then leading AI adoption at an oil and gas company, and now building an operations platform in FMCG. The work is usually internal and sensitive: budgets, multi-level approvals, payments, and data that stays in-house.
+<br/>
 
 <table>
 <tr>
-<td width="33%" align="center"><b>Now</b><br/>FMCG operations platform<br/><sub>PT Eka Jaya International</sub></td>
-<td width="33%" align="center"><b>Focus</b><br/>Internal systems, approvals, local AI<br/><sub>business value, not a demo</sub></td>
-<td width="33%" align="center"><b>Study</b><br/>BSc Information Technology<br/><sub>Asia Pacific University Malaysia</sub></td>
+<td width="25%" align="center"><b>3</b><br/>industries shipped<br/><sub>mining · oil & gas · FMCG</sub></td>
+<td width="25%" align="center"><b>12</b><br/>approval routes<br/><sub>tied into the ERP budget</sub></td>
+<td width="25%" align="center"><b>1</b><br/>local AI desk<br/><sub>data that does not leave</sub></td>
+<td width="25%" align="center"><b>6 mo</b><br/>junior to lead<br/><sub>then the only IT lead</sub></td>
+</tr>
+</table>
+
+## About
+
+I build the internal machinery a company actually runs on. Not a slide. A workflow with a budget check, a name on the approval, and a screen someone opens on Monday.
+
+The path started as the junior developer, became the only IT lead across a mining group, then the person who took AI adoption at an oil and gas company from a trial into daily work. Right now that same habit is an operations platform in beauty and personal care: events, KOL flows, payments, documents, and the budget those things spend.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### Now
+**PT Eka Jaya International**  
+FMCG operations platform. Events, payments, documents, and a 12-route approval that checks, reserves, and releases budget in the ERP.
+
+</td>
+<td width="33%" valign="top">
+
+### Focus
+Internal systems, approval engines, and AI that stays on a machine in the building. The test is whether the team uses it after the demo ends.
+
+</td>
+<td width="33%" valign="top">
+
+### Study
+**Asia Pacific University of Malaysia**  
+BSc Information Technology, Business Information Systems, 2020–2024. Google Digital Garage, Digital Marketing, 2019.
+
+</td>
 </tr>
 </table>
 
 ## Stack
 
-**Build**
+<div align="center">
 
-![C#](https://img.shields.io/badge/C%23-6B4A32?style=flat-square&logo=csharp&logoColor=E8B86D)
-![.NET](https://img.shields.io/badge/.NET-6B4A32?style=flat-square&logo=dotnet&logoColor=E8B86D)
-![Node.js](https://img.shields.io/badge/Node.js-6B4A32?style=flat-square&logo=nodedotjs&logoColor=E8B86D)
-![Express](https://img.shields.io/badge/Express-6B4A32?style=flat-square&logo=express&logoColor=E8B86D)
-![PHP](https://img.shields.io/badge/PHP-6B4A32?style=flat-square&logo=php&logoColor=E8B86D)
-![REST](https://img.shields.io/badge/REST_API-6B4A32?style=flat-square&logoColor=E8B86D)
-![JWT](https://img.shields.io/badge/JWT-6B4A32?style=flat-square&logoColor=E8B86D)
-![OAuth](https://img.shields.io/badge/OAuth-6B4A32?style=flat-square&logoColor=E8B86D)
+<img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,express,php,vue,nuxtjs,react,nextjs,ts,tailwind,flutter,mysql,postgres,mongodb,py,docker,git,githubactions,figma,linux,postman&perline=11" alt="Languages and tools" />
 
-![Vue.js](https://img.shields.io/badge/Vue.js-E8B86D?style=flat-square&logo=vuedotjs&logoColor=6B4A32)
-![Nuxt](https://img.shields.io/badge/Nuxt-E8B86D?style=flat-square&logo=nuxtdotjs&logoColor=6B4A32)
-![React](https://img.shields.io/badge/React-E8B86D?style=flat-square&logo=react&logoColor=6B4A32)
-![Next.js](https://img.shields.io/badge/Next.js-E8B86D?style=flat-square&logo=nextdotjs&logoColor=6B4A32)
-![TypeScript](https://img.shields.io/badge/TypeScript-E8B86D?style=flat-square&logo=typescript&logoColor=6B4A32)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-E8B86D?style=flat-square&logo=tailwindcss&logoColor=6B4A32)
-![Flutter](https://img.shields.io/badge/Flutter-E8B86D?style=flat-square&logo=flutter&logoColor=6B4A32)
+</div>
 
-**Data and decisions**
+<table>
+<tr>
+<td width="33%" valign="top">
 
-![MySQL](https://img.shields.io/badge/MySQL-E8B86D?style=flat-square&logo=mysql&logoColor=6B4A32)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-E8B86D?style=flat-square&logo=postgresql&logoColor=6B4A32)
-![MongoDB](https://img.shields.io/badge/MongoDB-E8B86D?style=flat-square&logo=mongodb&logoColor=6B4A32)
-![Python](https://img.shields.io/badge/Python-E8B86D?style=flat-square&logo=python&logoColor=6B4A32)
-![Pandas](https://img.shields.io/badge/Pandas-E8B86D?style=flat-square&logo=pandas&logoColor=6B4A32)
-![Power BI](https://img.shields.io/badge/Power_BI-E8B86D?style=flat-square&logo=powerbi&logoColor=6B4A32)
-![Looker Studio](https://img.shields.io/badge/Looker_Studio-E8B86D?style=flat-square&logo=looker&logoColor=6B4A32)
+**Build**  
+C# · .NET · Node · Express · PHP  
+Vue · Nuxt · React · Next · TypeScript  
+Tailwind · Flutter · REST · JWT · OAuth
 
-**How the work ships**
+</td>
+<td width="33%" valign="top">
 
-![Git](https://img.shields.io/badge/Git-E8B86D?style=flat-square&logo=git&logoColor=6B4A32)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-E8B86D?style=flat-square&logo=githubactions&logoColor=6B4A32)
-![Docker](https://img.shields.io/badge/Docker-E8B86D?style=flat-square&logo=docker&logoColor=6B4A32)
-![Postman](https://img.shields.io/badge/Postman-E8B86D?style=flat-square&logo=postman&logoColor=6B4A32)
-![Linux](https://img.shields.io/badge/Linux-E8B86D?style=flat-square&logo=linux&logoColor=6B4A32)
-![Figma](https://img.shields.io/badge/Figma-E8B86D?style=flat-square&logo=figma&logoColor=6B4A32)
-![n8n](https://img.shields.io/badge/n8n-E8B86D?style=flat-square&logo=n8n&logoColor=6B4A32)
+**Decide**  
+MySQL · PostgreSQL · MongoDB  
+Python · Pandas · Power BI · Looker Studio  
+The number has to survive a meeting.
 
-Systems analysis, approval flows, ERP integration, and cross-department rollout sit next to the code. The AI I bring into a company is a tool the team uses, including a local model when the data should not leave the building.
+</td>
+<td width="33%" valign="top">
+
+**Ship**  
+Git · GitHub Actions · Docker · Linux  
+Postman · Figma · n8n  
+Analysis, ERP, and rollout sit next to the code.
+
+</td>
+</tr>
+</table>
 
 ## Work you can open
 
-Public repositories. Internal client systems stay off this page.
+Public repositories only. Client systems that hold a budget or a payroll stay off this page.
 
-| | Piece | What it is |
-|---|---|---|
-| 🏮 | [**YKZ POS**](https://github.com/Milize21/YKZ-POS) | Yorukaze Production POS. A production point-of-sale system, in TypeScript. |
-| 桜 | [**NomaX JP Learn**](https://github.com/Milize21/JpLearning) | A Japanese learning platform, from kana through JLPT N3. English and Indonesian UI with kanji support. |
-| 🏙 | [**Paradise Group Web**](https://github.com/Milize21/Paradise_group_web) | A multi-tenant CMS plus three company sites. |
-| 🎴 | [**Kerta**](https://github.com/Milize21/Kerta) | Official portfolio site for Kertanegara Esports. |
-| 🤖 | [**Paradise AI**](https://github.com/Milize21/Paradise_AI_PRJ) | A self-hosted AI platform for an internal team. |
-| 📋 | [**Task Tracker**](https://github.com/Milize21/Paradise-task-tracker) | Work management for Paradise operations. |
-| 📦 | [**Inventory Paradise**](https://github.com/Milize21/Paradise_Inventory-_Management_Systems) | Stock records for Paradise Perkasa. |
-| 📰 | [**BIA BINUS**](https://github.com/Milize21/BIA_BINUS) | Sentiment analysis of the Prabowo–Gibran inauguration. |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [YKZ POS](https://github.com/Milize21/YKZ-POS)
+![TypeScript](https://img.shields.io/badge/TypeScript-3D2B1F?style=flat-square&logo=typescript&logoColor=F6D7A2)
+<br/>Yorukaze Production point of sale. The counter, the stock, and the sale, in TypeScript.
+
+</td>
+<td width="50%" valign="top">
+
+### [NomaX JP Learn](https://github.com/Milize21/JpLearning)
+![C#](https://img.shields.io/badge/C%23-3D2B1F?style=flat-square&logo=csharp&logoColor=F6D7A2)
+<br/>Japanese study from kana through JLPT N3. English and Indonesian on the surface, kanji beside it.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Paradise Group Web](https://github.com/Milize21/Paradise_group_web)
+![TypeScript](https://img.shields.io/badge/TypeScript-3D2B1F?style=flat-square&logo=typescript&logoColor=F6D7A2)
+<br/>One CMS, three company sites. The group edits in one place and publishes three faces.
+
+</td>
+<td width="50%" valign="top">
+
+### [Kerta](https://github.com/Milize21/Kerta)
+![TypeScript](https://img.shields.io/badge/TypeScript-3D2B1F?style=flat-square&logo=typescript&logoColor=F6D7A2)
+<br/>Official portfolio for Kertanegara Esports. A public face, not an internal tool.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Paradise AI](https://github.com/Milize21/Paradise_AI_PRJ)
+![Python](https://img.shields.io/badge/Python-3D2B1F?style=flat-square&logo=python&logoColor=F6D7A2)
+<br/>A self-hosted AI platform for an internal team. The model stays where the files stay.
+
+</td>
+<td width="50%" valign="top">
+
+### [Task Tracker](https://github.com/Milize21/Paradise-task-tracker)
+![TypeScript](https://img.shields.io/badge/TypeScript-3D2B1F?style=flat-square&logo=typescript&logoColor=F6D7A2)
+<br/>Work management for Paradise operations. Who owns the task, and whether it moved.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Inventory Paradise](https://github.com/Milize21/Paradise_Inventory-_Management_Systems)
+![PHP](https://img.shields.io/badge/PHP-3D2B1F?style=flat-square&logo=php&logoColor=F6D7A2)
+<br/>Stock records for Paradise Perkasa. What came in, what went out, what is still on the shelf.
+
+</td>
+<td width="50%" valign="top">
+
+### [BIA BINUS](https://github.com/Milize21/BIA_BINUS)
+![Python](https://img.shields.io/badge/Python-3D2B1F?style=flat-square&logo=python&logoColor=F6D7A2)
+<br/>Sentiment on the Prabowo–Gibran inauguration. A study, not a product.
+
+</td>
+</tr>
+</table>
 
 ## Experience
 
-**Full Stack Developer, Enterprise Platform** · PT Eka Jaya International  
-*Beauty and personal care / FMCG · Sep 2026 — present*
+<table>
+<tr>
+<td width="28%" valign="top">
 
-Internal operations platform: events, KOL flows, payments, budgets, and documents. One flow is a 12-route approval tied to the ERP budget, from the check through releasing the budget. AI runs through a shared knowledge base, with an analyst model that stays on a local machine.
+**Sep 2026 — present**  
+Beauty & personal care  
+FMCG
 
-**Full Stack Developer and IT Project Manager** · PT Paradise Perkasa  
-*Oil and gas · Mar 2026 — Aug 2026*
+</td>
+<td valign="top">
 
-Moved from Senior Full Stack Developer to IT Project Manager in three months, owning the company's AI adoption and digitalization. Executive sales dashboards in Python, Power BI, and Looker Studio, plus management reports that run from Python to Excel on a schedule.
+### Full Stack Developer, Enterprise Platform
+**PT Eka Jaya International**
 
-**Full Stack Developer and IT Project Lead** · PT Solusi Daya Indonesia  
-*Mining · Jul 2024 — Dec 2025*
+The company's internal operations desk: events, KOL flows, payments, budgets, and documents. One approval walks twelve routes and talks to the ERP, from the check, to the reserve, to the release. AI sits in a shared knowledge base, with an analyst model that runs on a local machine.
 
-Moved from Junior Full Stack Developer to IT Project Lead in six months, the only IT lead across several subsidiaries. An office infrastructure migration with no downtime, plus server, CCTV, HRIS, and POS projects, and a paperless program for attendance and reporting. Internal web apps in PHP and MySQL.
+</td>
+</tr>
+<tr>
+<td width="28%" valign="top">
+
+**Mar 2026 — Aug 2026**  
+Oil & gas
+
+</td>
+<td valign="top">
+
+### Full Stack Developer and IT Project Manager
+**PT Paradise Perkasa**
+
+Senior developer to project manager in three months, then owner of the company's AI adoption and the digitalization program. Executive sales dashboards in Python, Power BI, and Looker Studio. Management reports leave Python and arrive in Excel on a schedule, without someone assembling them by hand.
+
+</td>
+</tr>
+<tr>
+<td width="28%" valign="top">
+
+**Jul 2024 — Dec 2025**  
+Mining
+
+</td>
+<td valign="top">
+
+### Full Stack Developer and IT Project Lead
+**PT Solusi Daya Indonesia**
+
+Junior to project lead in six months, then the only IT lead across several subsidiaries. Office infrastructure moved off the old stack with no downtime. Server, CCTV, HRIS, and POS landed as one program, plus paperless attendance and reporting. The internal web apps are PHP and MySQL, because that is what the building already ran.
+
+</td>
+</tr>
+</table>
 
 ## Education
 
-- **Asia Pacific University of Malaysia** · 2020–2024  
-  Bachelor of Science in Information Technology, specialism in Business Information Systems
-- **Google Digital Garage** · 2019  
-  Certification in Digital Marketing
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Asia Pacific University of Malaysia
+**2020 — 2024**  
+Bachelor of Science in Information Technology. Specialism in Business Information Systems.
+
+</td>
+<td width="50%" valign="top">
+
+### Google Digital Garage
+**2019**  
+Certification in Digital Marketing. The early habit of explaining a system to someone who does not live in the code.
+
+</td>
+</tr>
+</table>
+
+## Terminal
+
+The senja page is the one you can type in. This profile only keeps the door.
+
+<div align="center">
+
+<a href="https://milize21.github.io/Milize21/"><img alt="Open the 3D senja page" src="https://img.shields.io/badge/Open-3D_senja_page-E8B86D?style=for-the-badge&labelColor=3D2B1F&color=E8B86D"/></a>
+<a href="https://milize21.github.io/Milize21/#terminal"><img alt="Open the terminal" src="https://img.shields.io/badge/Type-help_whoami_omikuji-F6D7A2?style=for-the-badge&labelColor=3D2B1F&color=F6D7A2"/></a>
+
+</div>
+
+On that page: a rotating desktop and a stylized planet, a typing line, the project grid, the path, and a terminal. Commands: `help`, `whoami`, `skills`, `projects`, `omikuji`, `janken`, `guess`, `quiz`.
 
 ## GitHub trail
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Milize21&theme=solarized-light" alt="Profile summary" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Milize21&theme=gruvbox" alt="Profile summary" width="100%"/>
 
 <br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Milize21&theme=solarized-light" alt="Contribution numbers" width="48%"/>
-<img src="https://streak-stats.demolab.com?user=Milize21&hide_border=true&background=FBF6EE&stroke=6B4A32&ring=E8B86D&fire=E8A317&currStreakNum=6B4A32&sideNums=6B4A32&currStreakLabel=6B4A32&sideLabels=6B4A32&dates=A67C52" alt="Contribution streak" width="48%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Milize21&theme=gruvbox" alt="Contribution numbers" width="49%"/>
+<img src="https://streak-stats.demolab.com?user=Milize21&hide_border=true&background=1D2021&stroke=E8B86D&ring=E8B86D&fire=F6D7A2&currStreakNum=F6D7A2&sideNums=F6D7A2&currStreakLabel=EBDBB2&sideLabels=EBDBB2&dates=A89984" alt="Contribution streak" width="49%"/>
 
 <br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Milize21&theme=solarized-light" alt="Languages by repository" width="48%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Milize21&theme=solarized-light" alt="Languages by commit" width="48%"/>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Milize21&label=visitors&color=E8B86D&style=flat-square" alt="Visitor count"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Milize21&theme=gruvbox" alt="Languages by repository" width="49%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Milize21&theme=gruvbox" alt="Languages by commit" width="49%"/>
 
 <br/><br/>
 
 **Thanks for looking.**  
-Say hello at [bintangeko2120@gmail.com](mailto:bintangeko2120@gmail.com).
+The longer version, with the 3D scene, is [the senja page](https://milize21.github.io/Milize21/).  
+Or write to [bintangeko2120@gmail.com](mailto:bintangeko2120@gmail.com).
 
 </div>
