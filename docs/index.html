@@ -3,355 +3,126 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Qyra · 工房端末</title>
-  <style>
-    :root {
-      --ink: #0b0b0b;
-      --panel: #14120c;
-      --neon: #ffcc00;
-      --dim: #ffe082;
-      --mist: #fff8e1;
-      --line: rgba(255, 204, 0, 0.55);
-    }
-    * { box-sizing: border-box; }
-    html, body { height: 100%; }
-    body {
-      margin: 0;
-      background:
-        radial-gradient(900px 420px at 50% -10%, rgba(255, 204, 0, 0.2), transparent 60%),
-        var(--ink);
-      color: var(--mist);
-      font: 16px/1.5 "Cascadia Code", "Sarasa Gothic", "Yu Gothic", ui-monospace, monospace;
-    }
-    main {
-      max-width: 820px;
-      margin: 0 auto;
-      min-height: 100%;
-      padding: 18px 14px 16px;
-      display: flex;
-      flex-direction: column;
-    }
-    header h1 {
-      margin: 0;
-      color: var(--neon);
-      font-size: 1.35rem;
-      text-shadow: 0 0 18px rgba(255, 204, 0, 0.45);
-      letter-spacing: 0.04em;
-    }
-    header p { margin: 4px 0 12px; color: var(--dim); }
-    header a { color: var(--neon); }
-    .term {
-      flex: 1;
-      min-height: 0;
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      background: rgba(12, 11, 8, 0.94);
-      box-shadow: 0 0 0 1px rgba(255, 204, 0, 0.08), 0 18px 50px rgba(0, 0, 0, 0.35);
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-    }
-    .bar {
-      display: flex;
-      gap: 6px;
-      align-items: center;
-      padding: 10px 12px;
-      border-bottom: 1px solid var(--line);
-      color: var(--neon);
-      font-size: 0.85rem;
-    }
-    .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--neon); box-shadow: 0 0 8px var(--neon); }
-    #screen {
-      flex: 1;
-      overflow: auto;
-      padding: 14px 14px 6px;
-      white-space: pre-wrap;
-    }
-    #screen p { margin: 0 0 8px; }
-    #screen .in { color: var(--neon); }
-    #screen .ok { color: var(--mist); }
-    #screen .hot { color: var(--neon); }
-    form {
-      display: flex;
-      gap: 8px;
-      align-items: center;
-      padding: 10px 12px 12px;
-      border-top: 1px solid var(--line);
-    }
-    label { color: var(--neon); white-space: nowrap; }
-    input {
-      flex: 1;
-      background: transparent;
-      border: 0;
-      outline: 0;
-      color: var(--neon);
-      font: inherit;
-      caret-color: var(--neon);
-      min-width: 0;
-    }
-    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-    button {
-      background: #16140c;
-      color: var(--neon);
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      padding: 6px 10px;
-      font: inherit;
-      cursor: pointer;
-    }
-    button:hover, button:focus-visible { background: var(--neon); color: #111; }
-  </style>
+  <title>Qyra · Senja</title>
+  <meta name="description" content="Qyra, a full stack developer and IT project manager. A senja portfolio: warm light, calm work, real systems." />
+  <link rel="stylesheet" href="app.css" />
 </head>
 <body>
-  <main>
-    <header>
-      <h1>Workshop terminal · Qyra</h1>
-      <p>Type a command, or use the buttons. <a href="https://github.com/Milize21">back to the profile</a></p>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="veil" aria-hidden="true"></div>
+  <div class="progress" id="progress"></div>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#top">QYRA</a>
+      <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+      <div class="links" id="links">
+        <a href="#about">About</a>
+        <a href="#terminal">Terminal</a>
+        <a href="#work">Work</a>
+        <a href="#path">Path</a>
+        <a href="https://github.com/Milize21">GitHub</a>
+      </div>
+    </nav>
+
+    <header class="hero" id="top">
+      <p class="kicker">Senja · work smart</p>
+      <h1>Qyra</h1>
+      <p class="roles"><span id="role">Full Stack Developer</span></p>
+      <p class="lead">I turn a business process into a system people actually use. The light here is late afternoon: white sky, soft brown, warm yellow. The work is the same after the sun moves.</p>
+      <div class="actions">
+        <a class="btn" href="#work">See the work</a>
+        <a class="btn ghost" href="#terminal">Open the terminal</a>
+        <a class="btn ghost" href="mailto:bintangeko2120@gmail.com">Say hello</a>
+      </div>
     </header>
-    <section class="term" aria-label="Qyra terminal">
-      <div class="bar"><span class="dot"></span> qyra@workshop — bright yellow</div>
-      <div id="screen" role="log" aria-live="polite"></div>
-      <form id="form">
-        <label for="cmd">qyra@workshop:~$</label>
-        <input id="cmd" name="cmd" autocomplete="off" spellcheck="false" autofocus placeholder="type help" />
-      </form>
+
+    <section class="bento" id="about">
+      <article class="card">
+        <h2>About</h2>
+        <p>Full stack developer and IT project manager. The path ran from junior developer to leading IT across a mining group, then AI adoption at an oil and gas company, and now an operations platform in FMCG.</p>
+        <p>The useful work is usually internal: budgets, multi-level approvals, payments, and data that stays in the building.</p>
+      </article>
+      <article class="card">
+        <h2>Now</h2>
+        <p>FMCG operations platform at PT Eka Jaya International. Events, KOL flows, payments, budgets, and a 12-route approval tied to the ERP.</p>
+      </article>
+      <article class="card">
+        <h2>Focus</h2>
+        <p>Internal systems, approval engines, and local AI. Business value, not a demo. South Tangerang.</p>
+      </article>
     </section>
-    <div class="chips" id="chips"></div>
-  </main>
-  <script>
-    const screen = document.getElementById("screen");
-    const form = document.getElementById("form");
-    const input = document.getElementById("cmd");
-    const history = [];
-    let historyAt = -1;
-    const game = { mode: null, secret: 0, left: 0, step: 0, score: 0 };
 
-    const quiz = [
-      {
-        q: "What color is the torii on Qyra's banner?",
-        choices: ["classic red", "bright yellow", "midnight blue"],
-        answer: 1
-      },
-      {
-        q: "Which industry is Qyra building a platform for right now?",
-        choices: ["FMCG", "24-hour ramen", "airlines"],
-        answer: 0
-      },
-      {
-        q: "How far does NomaX JP Learn take a student?",
-        choices: ["JLPT N5 only", "JLPT N3", "JLPT N1 plus a sword"],
-        answer: 1
-      }
-    ];
+    <section class="section" id="stack">
+      <h2>Stack</h2>
+      <div class="chips">
+        <span class="chip">C#</span><span class="chip">.NET</span><span class="chip">Node.js</span><span class="chip">PHP</span>
+        <span class="chip">Vue</span><span class="chip">Nuxt</span><span class="chip">React</span><span class="chip">Next.js</span>
+        <span class="chip">TypeScript</span><span class="chip">Tailwind</span><span class="chip">Flutter</span>
+        <span class="chip">MySQL</span><span class="chip">PostgreSQL</span><span class="chip">MongoDB</span><span class="chip">Python</span>
+        <span class="chip">Power BI</span><span class="chip">Docker</span><span class="chip">GitHub Actions</span><span class="chip">n8n</span>
+      </div>
+    </section>
 
-    const fortunes = [
-      ["Great luck", "Today's deploy is friendly. Write the note down anyway."],
-      ["Good luck", "The bug is small. The ego is not. Shrink one of them."],
-      ["Luck", "A good day to finish one ticket. One done beats ten ideas."],
-      ["Small luck", "Tea first. Rushed code usually comes back tomorrow with a friend."],
-      ["Modest luck", "The tests will save you. Bravery will not."],
-      ["Bad luck", "Do not force-push today. Drink water and read the diff slowly."]
-    ];
+    <section class="section" id="terminal">
+      <h2>Terminal</h2>
+      <p>A small evening desk. Try <code>help</code>, <code>omikuji</code>, <code>janken rock</code>, <code>guess</code>, or <code>quiz</code>.</p>
+      <div class="term">
+        <div class="term-bar"><span>qyra@senja</span><span>warm light</span></div>
+        <div id="screen" role="log" aria-live="polite"></div>
+        <form class="cmd" id="form">
+          <label for="cmd">qyra@senja:~$</label>
+          <input id="cmd" autocomplete="off" spellcheck="false" placeholder="type help" />
+        </form>
+        <div class="quick" id="quick">
+          <button type="button" data-cmd="help">help</button>
+          <button type="button" data-cmd="whoami">whoami</button>
+          <button type="button" data-cmd="skills">skills</button>
+          <button type="button" data-cmd="omikuji">omikuji</button>
+          <button type="button" data-cmd="janken rock">janken</button>
+          <button type="button" data-cmd="guess">guess</button>
+          <button type="button" data-cmd="quiz">quiz</button>
+          <button type="button" data-cmd="tea">tea</button>
+        </div>
+      </div>
+    </section>
 
-    const chips = ["help", "whoami", "omikuji", "janken rock", "guess", "quiz", "neko", "tea"];
-    const chipBox = document.getElementById("chips");
-    chips.forEach(function (name) {
-      const button = document.createElement("button");
-      button.type = "button";
-      button.textContent = name;
-      button.addEventListener("click", function () {
-        input.value = name;
-        form.requestSubmit();
-      });
-      chipBox.appendChild(button);
-    });
+    <section class="section" id="work">
+      <h2>Work you can open</h2>
+      <p>Public repositories. Internal client systems stay off this page.</p>
+      <div class="grid" id="projects"></div>
+    </section>
 
-    function say(text, kind) {
-      String(text).split("\n").forEach(function (line) {
-        const row = document.createElement("p");
-        row.className = kind || "ok";
-        row.textContent = line;
-        screen.appendChild(row);
-      });
-      screen.scrollTop = screen.scrollHeight;
-    }
+    <section class="section" id="path">
+      <h2>Path</h2>
+      <div class="timeline">
+        <article class="step">
+          <p class="when">Sep 2026 — present · Beauty and personal care / FMCG</p>
+          <h3>Full Stack Developer, Enterprise Platform</h3>
+          <p>PT Eka Jaya International. Internal operations: events, payments, budgets, documents, and a local analyst model beside a shared knowledge base.</p>
+        </article>
+        <article class="step">
+          <p class="when">Mar 2026 — Aug 2026 · Oil and gas</p>
+          <h3>Full Stack Developer and IT Project Manager</h3>
+          <p>PT Paradise Perkasa. From senior developer to project manager in three months. Executive sales dashboards and scheduled management reports.</p>
+        </article>
+        <article class="step">
+          <p class="when">Jul 2024 — Dec 2025 · Mining</p>
+          <h3>Full Stack Developer and IT Project Lead</h3>
+          <p>PT Solusi Daya Indonesia. The only IT lead across several subsidiaries. Infrastructure migration with no downtime, plus HRIS, POS, and paperless reporting.</p>
+        </article>
+        <article class="step">
+          <p class="when">2020 — 2024 · Malaysia</p>
+          <h3>BSc Information Technology</h3>
+          <p>Asia Pacific University of Malaysia, specialism in Business Information Systems. Google Digital Garage, Digital Marketing, 2019.</p>
+        </article>
+      </div>
+    </section>
 
-    function pick(list) {
-      return list[Math.floor(Math.random() * list.length)];
-    }
-
-    function handsOf(word) {
-      const map = { rock: "rock", paper: "paper", scissors: "scissors" };
-      return map[word] || null;
-    }
-
-    function playJanken(word) {
-      const you = handsOf(word);
-      if (!you) return "Use: janken rock | paper | scissors";
-      const cpu = pick(["rock", "paper", "scissors"]);
-      const win = (you === "rock" && cpu === "scissors") || (you === "scissors" && cpu === "paper") || (you === "paper" && cpu === "rock");
-      const draw = you === cpu;
-      const verdict = draw ? "Draw. The torii just glows. Nobody wins." : win ? "You win. The yellow light blinks once, out of respect." : "Qyra wins. Call it luck. It was Math.random.";
-      return "You: " + you + "\nQyra: " + cpu + "\n" + verdict;
-    }
-
-    function startGuess() {
-      game.mode = "guess";
-      game.secret = 1 + Math.floor(Math.random() * 9);
-      game.left = 3;
-      return "I picked a number from 1 to 9. You get 3 guesses.\nType the number. help still works.";
-    }
-
-    function takeGuess(raw) {
-      const n = Number(raw);
-      if (!Number.isInteger(n) || n < 1 || n > 9) return "Use a whole number from 1 to 9.";
-      game.left -= 1;
-      if (n === game.secret) {
-        game.mode = null;
-        return "Correct. It was " + game.secret + ". You may gloat for eight seconds.";
-      }
-      if (game.left === 0) {
-        const secret = game.secret;
-        game.mode = null;
-        return "Out of guesses. It was " + secret + ". Run guess to try again.";
-      }
-      return (n < game.secret ? "Too low." : "Too high.") + " Guesses left: " + game.left + ".";
-    }
-
-    function startQuiz() {
-      game.mode = "quiz";
-      game.step = 0;
-      game.score = 0;
-      return askQuiz();
-    }
-
-    function askQuiz() {
-      const item = quiz[game.step];
-      return item.q + "\n" + item.choices.map(function (choice, i) { return (i + 1) + ". " + choice; }).join("\n") + "\nType 1, 2, or 3.";
-    }
-
-    function takeQuiz(raw) {
-      const n = Number(raw);
-      if (n < 1 || n > 3 || !Number.isInteger(n)) return "Answer with 1, 2, or 3.";
-      const item = quiz[game.step];
-      const good = n - 1 === item.answer;
-      if (good) game.score += 1;
-      const note = good ? "Correct." : "Not that one. The answer was: " + item.choices[item.answer] + ".";
-      game.step += 1;
-      if (game.step >= quiz.length) {
-        const score = game.score;
-        game.mode = null;
-        return note + "\nScore " + score + "/" + quiz.length + ". " + (score === quiz.length ? "You actually read the profile." : "Close enough. Scroll the profile again.");
-      }
-      return note + "\n\n" + askQuiz();
-    }
-
-    function helpText() {
-      return [
-        "commands",
-        "  help              this list",
-        "  whoami            who Qyra is",
-        "  omikuji           a fortune slip",
-        "  janken <hand>     rock, paper, or scissors",
-        "  guess             guess a number from 1 to 9",
-        "  quiz              three short questions",
-        "  neko              a cat on duty",
-        "  tea               pour some tea",
-        "  ls                what is on the desk",
-        "  sudo              go ahead, try",
-        "  clear             clear the screen",
-        "  milize            the old name"
-      ].join("\n");
-    }
-
-    function answer(line) {
-      const text = line.trim();
-      const lower = text.toLowerCase();
-      if (!text) return "";
-      if (game.mode === "guess" && /^\d+$/.test(lower)) return takeGuess(lower);
-      if (game.mode === "quiz" && /^[123]$/.test(lower)) return takeQuiz(lower);
-
-      const bits = lower.split(/\s+/);
-      const cmd = bits[0];
-      const rest = bits.slice(1).join(" ");
-
-      switch (cmd) {
-        case "help":
-        case "?":
-          return helpText();
-        case "whoami":
-          return "Qyra\nFull stack developer and IT project manager.\nTurns business processes into systems people actually use.";
-        case "hello":
-        case "hi":
-        case "hey":
-          return "Hello, I'm Qyra.\nThe terminal is on. Play around. Do not sudo production.";
-        case "omikuji": {
-          const slip = pick(fortunes);
-          return slip[0] + "\n" + slip[1];
-        }
-        case "janken":
-          return playJanken(rest);
-        case "guess":
-          return startGuess();
-        case "quiz":
-          return startQuiz();
-        case "neko":
-          return " /\\_/\\\n( o.o )  meow\n > ^ <\nThe cat is guarding the warnings. Do not dismiss all of them.";
-        case "tea":
-          return "Tea is poured.\nIt is hot. The diff can wait.";
-        case "ls":
-          return "banner.jpg   README.md   terminal/\nrepos/       notes.md    bright-yellow/";
-        case "pwd":
-          return "/home/qyra/workshop";
-        case "sudo":
-          return "Qyra declines, politely.\nRoot is not available in this toy terminal.";
-        case "echo":
-          return rest || "";
-        case "date":
-          return new Date().toLocaleString("en-US", { dateStyle: "full", timeStyle: "short" });
-        case "milize":
-        case "milize21":
-          return "The name on the page is Qyra.\nThe GitHub login stays as it is, so this profile page does not move.";
-        case "clear":
-          screen.replaceChildren();
-          return "";
-        case "exit":
-          return "This terminal has no exit door. The link back to the profile is above.";
-        default:
-          return "Unknown command: " + cmd + "\nType help.";
-      }
-    }
-
-    function run(line) {
-      if (line.trim()) {
-        history.push(line);
-        historyAt = history.length;
-        say("qyra@workshop:~$ " + line, "in");
-      }
-      const out = answer(line);
-      if (out) say(out, "ok");
-    }
-
-    form.addEventListener("submit", function (event) {
-      event.preventDefault();
-      const line = input.value;
-      input.value = "";
-      run(line);
-    });
-
-    input.addEventListener("keydown", function (event) {
-      if (event.key === "ArrowUp") {
-        event.preventDefault();
-        if (historyAt > 0) historyAt -= 1;
-        input.value = history[historyAt] || "";
-      } else if (event.key === "ArrowDown") {
-        event.preventDefault();
-        if (historyAt < history.length) historyAt += 1;
-        input.value = history[historyAt] || "";
-      }
-    });
-
-    say("Workshop terminal is on.\nThe name on this screen is Qyra.\nType help for the command list.", "hot");
-  </script>
+    <footer>
+      <p>Thanks for staying until the light changed.</p>
+      <p><a href="mailto:bintangeko2120@gmail.com">bintangeko2120@gmail.com</a> · <a href="https://github.com/Milize21">GitHub</a></p>
+    </footer>
+  </div>
+  <script type="module" src="app.js"></script>
 </body>
 </html>
