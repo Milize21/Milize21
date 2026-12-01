@@ -5,13 +5,13 @@
 # Hello, I'm Qyra
 ### Bintang Eko Ramadhan
 
-[![Typing](https://readme-typing-svg.demolab.com?font=Zen+Maru+Gothic&weight=700&size=22&duration=2800&pause=900&color=FFE600&center=true&vCenter=true&width=780&height=50&lines=Qyra+%C2%B7+Full+Stack+Developer;IT+Project+Manager+%C2%B7+Applied+AI;From+a+business+need+to+a+system+that+runs)](https://github.com/Milize21)
+[![Typing](https://readme-typing-svg.demolab.com?font=Zen+Maru+Gothic&weight=700&size=22&duration=2800&pause=900&color=FFCC00&center=true&vCenter=true&width=780&height=50&lines=Qyra+%C2%B7+Full+Stack+Developer;IT+Project+Manager+%C2%B7+Applied+AI;From+a+business+need+to+a+system+that+runs)](https://github.com/Milize21)
 
 <p>
-  <a href="https://github.com/Milize21"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Qyra-111111?style=for-the-badge&logo=github&logoColor=FFE600"/></a>
-  <a href="mailto:bintangeko2120@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-say_hello-FFE600?style=for-the-badge&logo=gmail&logoColor=111111"/></a>
-  <img alt="Location" src="https://img.shields.io/badge/Based_in-South_Tangerang-FFE600?style=for-the-badge&logo=googlemaps&logoColor=111111"/>
-  <img alt="Languages" src="https://img.shields.io/badge/Languages-EN_%C2%B7_ID_%C2%B7_MS-111111?style=for-the-badge&logoColor=FFE600"/>
+  <a href="https://github.com/Milize21"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Qyra-111111?style=for-the-badge&logo=github&logoColor=FFCC00"/></a>
+  <a href="mailto:bintangeko2120@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-say_hello-FFCC00?style=for-the-badge&logo=gmail&logoColor=111111"/></a>
+  <img alt="Location" src="https://img.shields.io/badge/Based_in-South_Tangerang-FFCC00?style=for-the-badge&logo=googlemaps&logoColor=111111"/>
+  <img alt="Languages" src="https://img.shields.io/badge/Languages-EN_%C2%B7_ID_%C2%B7_MS-111111?style=for-the-badge&logoColor=FFCC00"/>
 </p>
 
 <sub>Listen to the requirement. Turn it into a system. Make it run on the floor.</sub>
@@ -22,7 +22,7 @@
 
 <div align="center">
 
-<a href="https://milize21.github.io/Milize21/"><img alt="Open Qyra's terminal" src="https://img.shields.io/badge/%E2%96%B6_open_terminal-type_here-FFE600?style=for-the-badge&labelColor=111111&color=FFE600"/></a>
+<a href="https://milize21.github.io/Milize21/"><img alt="Open Qyra's terminal" src="https://img.shields.io/badge/%E2%96%B6_open_terminal-type_here-FFCC00?style=for-the-badge&labelColor=111111&color=FFCC00"/></a>
 
 That page takes real input: `help`, `omikuji`, `janken`, `guess`, `quiz`.  
 The commands below only open.
@@ -92,42 +92,42 @@ The path ran from junior developer to leading IT across a mining group with seve
 
 **Build**
 
-![C#](https://img.shields.io/badge/C%23-111111?style=flat-square&logo=csharp&logoColor=FFE600)
-![.NET](https://img.shields.io/badge/.NET-111111?style=flat-square&logo=dotnet&logoColor=FFE600)
-![Node.js](https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=FFE600)
-![Express](https://img.shields.io/badge/Express-111111?style=flat-square&logo=express&logoColor=FFE600)
-![PHP](https://img.shields.io/badge/PHP-111111?style=flat-square&logo=php&logoColor=FFE600)
-![REST](https://img.shields.io/badge/REST_API-111111?style=flat-square&logoColor=FFE600)
-![JWT](https://img.shields.io/badge/JWT-111111?style=flat-square&logoColor=FFE600)
-![OAuth](https://img.shields.io/badge/OAuth-111111?style=flat-square&logoColor=FFE600)
+![C#](https://img.shields.io/badge/C%23-111111?style=flat-square&logo=csharp&logoColor=FFCC00)
+![.NET](https://img.shields.io/badge/.NET-111111?style=flat-square&logo=dotnet&logoColor=FFCC00)
+![Node.js](https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=FFCC00)
+![Express](https://img.shields.io/badge/Express-111111?style=flat-square&logo=express&logoColor=FFCC00)
+![PHP](https://img.shields.io/badge/PHP-111111?style=flat-square&logo=php&logoColor=FFCC00)
+![REST](https://img.shields.io/badge/REST_API-111111?style=flat-square&logoColor=FFCC00)
+![JWT](https://img.shields.io/badge/JWT-111111?style=flat-square&logoColor=FFCC00)
+![OAuth](https://img.shields.io/badge/OAuth-111111?style=flat-square&logoColor=FFCC00)
 
-![Vue.js](https://img.shields.io/badge/Vue.js-FFE600?style=flat-square&logo=vuedotjs&logoColor=111111)
-![Nuxt](https://img.shields.io/badge/Nuxt-FFE600?style=flat-square&logo=nuxtdotjs&logoColor=111111)
-![React](https://img.shields.io/badge/React-FFE600?style=flat-square&logo=react&logoColor=111111)
-![Next.js](https://img.shields.io/badge/Next.js-FFE600?style=flat-square&logo=nextdotjs&logoColor=111111)
-![TypeScript](https://img.shields.io/badge/TypeScript-FFE600?style=flat-square&logo=typescript&logoColor=111111)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-FFE600?style=flat-square&logo=tailwindcss&logoColor=111111)
-![Flutter](https://img.shields.io/badge/Flutter-FFE600?style=flat-square&logo=flutter&logoColor=111111)
+![Vue.js](https://img.shields.io/badge/Vue.js-FFCC00?style=flat-square&logo=vuedotjs&logoColor=111111)
+![Nuxt](https://img.shields.io/badge/Nuxt-FFCC00?style=flat-square&logo=nuxtdotjs&logoColor=111111)
+![React](https://img.shields.io/badge/React-FFCC00?style=flat-square&logo=react&logoColor=111111)
+![Next.js](https://img.shields.io/badge/Next.js-FFCC00?style=flat-square&logo=nextdotjs&logoColor=111111)
+![TypeScript](https://img.shields.io/badge/TypeScript-FFCC00?style=flat-square&logo=typescript&logoColor=111111)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-FFCC00?style=flat-square&logo=tailwindcss&logoColor=111111)
+![Flutter](https://img.shields.io/badge/Flutter-FFCC00?style=flat-square&logo=flutter&logoColor=111111)
 
 **Data and decisions**
 
-![MySQL](https://img.shields.io/badge/MySQL-FFE600?style=flat-square&logo=mysql&logoColor=111111)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-FFE600?style=flat-square&logo=postgresql&logoColor=111111)
-![MongoDB](https://img.shields.io/badge/MongoDB-FFE600?style=flat-square&logo=mongodb&logoColor=111111)
-![Python](https://img.shields.io/badge/Python-FFE600?style=flat-square&logo=python&logoColor=111111)
-![Pandas](https://img.shields.io/badge/Pandas-FFE600?style=flat-square&logo=pandas&logoColor=111111)
-![Power BI](https://img.shields.io/badge/Power_BI-FFE600?style=flat-square&logo=powerbi&logoColor=111111)
-![Looker Studio](https://img.shields.io/badge/Looker_Studio-FFE600?style=flat-square&logo=looker&logoColor=111111)
+![MySQL](https://img.shields.io/badge/MySQL-FFCC00?style=flat-square&logo=mysql&logoColor=111111)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-FFCC00?style=flat-square&logo=postgresql&logoColor=111111)
+![MongoDB](https://img.shields.io/badge/MongoDB-FFCC00?style=flat-square&logo=mongodb&logoColor=111111)
+![Python](https://img.shields.io/badge/Python-FFCC00?style=flat-square&logo=python&logoColor=111111)
+![Pandas](https://img.shields.io/badge/Pandas-FFCC00?style=flat-square&logo=pandas&logoColor=111111)
+![Power BI](https://img.shields.io/badge/Power_BI-FFCC00?style=flat-square&logo=powerbi&logoColor=111111)
+![Looker Studio](https://img.shields.io/badge/Looker_Studio-FFCC00?style=flat-square&logo=looker&logoColor=111111)
 
 **How the work ships**
 
-![Git](https://img.shields.io/badge/Git-FFE600?style=flat-square&logo=git&logoColor=111111)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-FFE600?style=flat-square&logo=githubactions&logoColor=111111)
-![Docker](https://img.shields.io/badge/Docker-FFE600?style=flat-square&logo=docker&logoColor=111111)
-![Postman](https://img.shields.io/badge/Postman-FFE600?style=flat-square&logo=postman&logoColor=111111)
-![Linux](https://img.shields.io/badge/Linux-FFE600?style=flat-square&logo=linux&logoColor=111111)
-![Figma](https://img.shields.io/badge/Figma-FFE600?style=flat-square&logo=figma&logoColor=111111)
-![n8n](https://img.shields.io/badge/n8n-FFE600?style=flat-square&logo=n8n&logoColor=111111)
+![Git](https://img.shields.io/badge/Git-FFCC00?style=flat-square&logo=git&logoColor=111111)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-FFCC00?style=flat-square&logo=githubactions&logoColor=111111)
+![Docker](https://img.shields.io/badge/Docker-FFCC00?style=flat-square&logo=docker&logoColor=111111)
+![Postman](https://img.shields.io/badge/Postman-FFCC00?style=flat-square&logo=postman&logoColor=111111)
+![Linux](https://img.shields.io/badge/Linux-FFCC00?style=flat-square&logo=linux&logoColor=111111)
+![Figma](https://img.shields.io/badge/Figma-FFCC00?style=flat-square&logo=figma&logoColor=111111)
+![n8n](https://img.shields.io/badge/n8n-FFCC00?style=flat-square&logo=n8n&logoColor=111111)
 
 Systems analysis, approval flows, ERP integration, and cross-department rollout sit next to the code. The AI I bring into a company is a tool the team uses, including a local model when the data should not leave the building.
 
@@ -179,7 +179,7 @@ Moved from Junior Full Stack Developer to IT Project Lead in six months, the onl
 <br/>
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Milize21&theme=gruvbox" alt="Contribution numbers" width="48%"/>
-<img src="https://streak-stats.demolab.com?user=Milize21&hide_border=true&background=111111&stroke=FFE600&ring=FFE600&fire=FFE600&currStreakNum=FFE600&sideNums=FFE600&currStreakLabel=FFF4C2&sideLabels=FFF4C2&dates=F0D56A" alt="Contribution streak" width="48%"/>
+<img src="https://streak-stats.demolab.com?user=Milize21&hide_border=true&background=111111&stroke=FFCC00&ring=FFCC00&fire=FFCC00&currStreakNum=FFCC00&sideNums=FFCC00&currStreakLabel=FFF8E1&sideLabels=FFF8E1&dates=FFE082" alt="Contribution streak" width="48%"/>
 
 <br/>
 
@@ -188,7 +188,7 @@ Moved from Junior Full Stack Developer to IT Project Lead in six months, the onl
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Milize21&label=visitors&color=FFE600&style=flat-square" alt="Visitor count"/>
+<img src="https://komarev.com/ghpvc/?username=Milize21&label=visitors&color=FFCC00&style=flat-square" alt="Visitor count"/>
 
 <br/><br/>
 
