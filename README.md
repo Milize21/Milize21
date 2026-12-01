@@ -76,8 +76,8 @@ Internal systems. Approvals. AI that stays in the building.
 
 <br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Milize21&bg_color=00000000&title_color=F6C453&text_color=F6C453&icon_color=F6C453&border_color=F6C453" alt="Languages by repository" width="49%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Milize21&bg_color=00000000&title_color=F6C453&text_color=F6C453&icon_color=F6C453&border_color=F6C453" alt="Languages by commit" width="49%"/>
+<img src="assets/langs-repo.png" alt="Languages by repository, in gold" width="49%"/>
+<img src="assets/langs-commit.png" alt="Languages by commit, in gold" width="49%"/>
 
 <br/><br/>
 
