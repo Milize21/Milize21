@@ -7,7 +7,7 @@
 [![Typing](https://readme-typing-svg.demolab.com?font=Libre+Baskerville&weight=700&size=24&duration=2800&pause=900&color=E8B86D&center=true&vCenter=true&width=720&height=50&lines=Full+Stack+Developer;IT+Project+Manager;Work+smart.+Ship+calm.)](https://github.com/Milize21)
 
 <p>
-  <a href="https://milize21.github.io/Milize21/"><img alt="Open the senja page" src="https://img.shields.io/badge/Open-the_senja_page-E8B86D?style=for-the-badge&labelColor=3D2B1F&color=E8B86D"/></a>
+  <a href="https://milize21.github.io/Milize21/"><img alt="Chilling room" src="https://img.shields.io/badge/Chilling_room-open-2A1810?style=for-the-badge&labelColor=8A5A22&logoColor=F6C453"/></a>
   <a href="mailto:bintangeko2120@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-say_hello-F6D7A2?style=for-the-badge&logo=gmail&logoColor=3D2B1F"/></a>
   <img alt="South Tangerang" src="https://img.shields.io/badge/South_Tangerang-senja-3D2B1F?style=for-the-badge&logo=googlemaps&logoColor=F6D7A2"/>
 </p>
@@ -76,11 +76,11 @@ Internal systems. Approvals. AI that stays in the building.
 
 <br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Milize21&bg_color=2A1810&title_color=F6C453&text_color=FFF4D6&icon_color=E8A23A&border_color=F6C453" alt="Languages by repository" width="49%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Milize21&bg_color=2A1810&title_color=F6C453&text_color=FFF4D6&icon_color=E8A23A&border_color=F6C453" alt="Languages by commit" width="49%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Milize21&bg_color=00000000&title_color=F6C453&text_color=F6C453&icon_color=F6C453&border_color=F6C453" alt="Languages by repository" width="49%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Milize21&bg_color=00000000&title_color=F6C453&text_color=F6C453&icon_color=F6C453&border_color=F6C453" alt="Languages by commit" width="49%"/>
 
 <br/><br/>
 
-The moving scene, the desktop, the planet, and the terminal live on <a href="https://milize21.github.io/Milize21/">the senja page</a>.
+The moving scene, the desktop, the planet, and the terminal live in the <a href="https://milize21.github.io/Milize21/">Chilling room</a>.
 
 </div>
