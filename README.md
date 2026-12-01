@@ -120,26 +120,21 @@ Dari Junior Full Stack Developer ke IT Project Lead dalam enam bulan, satu-satun
 
 <div align="center">
 
-<table>
-<tr>
-<td width="55%">
-<img src="https://github-readme-stats.vercel.app/api?username=Milize21&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0d1117&title_color=F2A7C3&icon_color=E0AF68&text_color=c9d1d9&ring_color=F2A7C3" alt="Statistik GitHub Milize21" width="100%"/>
-</td>
-<td width="45%">
-<img src="https://streak-stats.demolab.com?user=Milize21&hide_border=true&background=0D1117&stroke=F2A7C3&ring=F2A7C3&fire=E0AF68&currStreakNum=F2A7C3&sideNums=E0AF68&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=8B949E" alt="Runtunan kontribusi" width="100%"/>
-</td>
-</tr>
-</table>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Milize21&layout=compact&hide_border=true&bg_color=0d1117&title_color=F2A7C3&text_color=c9d1d9&langs_count=8" alt="Bahasa yang paling sering dipakai" width="62%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Milize21&theme=tokyonight" alt="Ringkasan profil" width="100%"/>
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Milize21&bg_color=0d1117&color=c9d1d9&line=F2A7C3&point=E0AF68&area=true&hide_border=true&custom_title=活動%20·%20aktivitas" alt="Grafik aktivitas" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Milize21&theme=tokyonight" alt="Angka kontribusi" width="48%"/>
+<img src="https://streak-stats.demolab.com?user=Milize21&hide_border=true&background=0D1117&stroke=F2A7C3&ring=F2A7C3&fire=E0AF68&currStreakNum=F2A7C3&sideNums=E0AF68&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=8B949E" alt="Runtunan kontribusi" width="48%"/>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Milize21&label=来訪者&color=F2A7C3&style=flat-square" alt="Penghitung kunjungan"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Milize21&theme=tokyonight" alt="Bahasa per repositori" width="48%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Milize21&theme=tokyonight" alt="Bahasa yang paling sering di-commit" width="48%"/>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Milize21&label=visitors&color=F2A7C3&style=flat-square" alt="Penghitung kunjungan"/>
 
 <br/><br/>
 
