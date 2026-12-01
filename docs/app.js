@@ -1,4 +1,4 @@
-import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js";
+import * as THREE from "three";
 import { GLTFLoader } from "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/GLTFLoader.js";
 
 const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -115,7 +115,7 @@ gltfLoader.load(modelUrl("models/desktop_pc/scene.gltf"), (gltf) => {
 gltfLoader.load(modelUrl("models/planet/scene.gltf"), (gltf) => {
   fitModel(gltf.scene, 1.7, new THREE.Vector3(-2.1, 0.15, -0.4));
 });
-resize();
+requestAnimationFrame(resize);
 
 function frame() {
   requestAnimationFrame(frame);
