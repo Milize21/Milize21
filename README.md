@@ -62,27 +62,22 @@ Internal systems. Approvals. AI that stays in the building.
 
 ## Open work
 
-<table>
-<tr>
-<td width="25%"><a href="https://github.com/Milize21/YKZ-POS"><b>YKZ POS</b></a><br/><sub>TypeScript · point of sale</sub></td>
-<td width="25%"><a href="https://github.com/Milize21/JpLearning"><b>JP Learn</b></a><br/><sub>C# · kana to N3</sub></td>
-<td width="25%"><a href="https://github.com/Milize21/Paradise_group_web"><b>Group web</b></a><br/><sub>TypeScript · 3 sites</sub></td>
-<td width="25%"><a href="https://github.com/Milize21/Kerta"><b>Kerta</b></a><br/><sub>TypeScript · esports</sub></td>
-</tr>
-<tr>
-<td width="25%"><a href="https://github.com/Milize21/Paradise_AI_PRJ"><b>Paradise AI</b></a><br/><sub>Python · self-hosted</sub></td>
-<td width="25%"><a href="https://github.com/Milize21/Paradise-task-tracker"><b>Tasks</b></a><br/><sub>TypeScript · ops</sub></td>
-<td width="25%"><a href="https://github.com/Milize21/Paradise_Inventory-_Management_Systems"><b>Inventory</b></a><br/><sub>PHP · stock</sub></td>
-<td width="25%"><a href="https://github.com/Milize21/BIA_BINUS"><b>BIA</b></a><br/><sub>Python · sentiment</sub></td>
-</tr>
-</table>
-
 <div align="center">
 
+<a href="https://github.com/Milize21/YKZ-POS"><img alt="YKZ POS" src="https://img.shields.io/badge/YKZ_POS-TypeScript-2A1810?style=for-the-badge&labelColor=8A5A22&logo=typescript&logoColor=F6C453"/></a>
+<a href="https://github.com/Milize21/JpLearning"><img alt="JP Learn" src="https://img.shields.io/badge/JP_Learn-C%23-2A1810?style=for-the-badge&labelColor=8A5A22&logo=csharp&logoColor=F6C453"/></a>
+<a href="https://github.com/Milize21/Paradise_group_web"><img alt="Group web" src="https://img.shields.io/badge/Group_web-TypeScript-2A1810?style=for-the-badge&labelColor=8A5A22&logo=typescript&logoColor=F6C453"/></a>
+<a href="https://github.com/Milize21/Kerta"><img alt="Kerta" src="https://img.shields.io/badge/Kerta-TypeScript-2A1810?style=for-the-badge&labelColor=8A5A22&logo=typescript&logoColor=F6C453"/></a>
 <br/>
+<a href="https://github.com/Milize21/Paradise_AI_PRJ"><img alt="Paradise AI" src="https://img.shields.io/badge/Paradise_AI-Python-2A1810?style=for-the-badge&labelColor=8A5A22&logo=python&logoColor=F6C453"/></a>
+<a href="https://github.com/Milize21/Paradise-task-tracker"><img alt="Tasks" src="https://img.shields.io/badge/Tasks-TypeScript-2A1810?style=for-the-badge&labelColor=8A5A22&logo=typescript&logoColor=F6C453"/></a>
+<a href="https://github.com/Milize21/Paradise_Inventory-_Management_Systems"><img alt="Inventory" src="https://img.shields.io/badge/Inventory-PHP-2A1810?style=for-the-badge&labelColor=8A5A22&logo=php&logoColor=F6C453"/></a>
+<a href="https://github.com/Milize21/BIA_BINUS"><img alt="BIA" src="https://img.shields.io/badge/BIA-Python-2A1810?style=for-the-badge&labelColor=8A5A22&logo=python&logoColor=F6C453"/></a>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Milize21&theme=gruvbox" alt="Languages" width="49%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Milize21&theme=gruvbox" alt="Commits by language" width="49%"/>
+<br/><br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Milize21&bg_color=2A1810&title_color=F6C453&text_color=FFF4D6&icon_color=E8A23A&border_color=F6C453" alt="Languages by repository" width="49%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Milize21&bg_color=2A1810&title_color=F6C453&text_color=FFF4D6&icon_color=E8A23A&border_color=F6C453" alt="Languages by commit" width="49%"/>
 
 <br/><br/>
 
